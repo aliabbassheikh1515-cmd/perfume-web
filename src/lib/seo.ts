@@ -1,0 +1,62 @@
+import type { Metadata } from "next";
+
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
+  "https://buraqcollection.pk";
+
+export const SITE_NAME = "Buraq Collection";
+export const DEFAULT_OG_IMAGE =
+  "/brand-logo/Lg-Burgundy-Buraq-Collection-Perfume-Logo.png";
+
+interface BuildMetadataInput {
+  title: string;
+  description: string;
+  path: string;
+  image?: string;
+  imageAlt?: string;
+  type?: "website" | "article";
+  noIndex?: boolean;
+}
+
+export function buildMetadata({
+  title,
+  description,
+  path,
+  image = DEFAULT_OG_IMAGE,
+  imageAlt = "Buraq Collection — Authentic Luxury Fragrances in Pakistan",
+  type = "website",
+  noIndex = false,
+}: BuildMetadataInput): Metadata {
+  const canonicalPath = path.startsWith("/") ? path : `/${path}`;
+  const fullUrl = `${SITE_URL}${canonicalPath === "/" ? "" : canonicalPath}`;
+
+  return {
+    title,
+    description,
+    alternates: {
+      canonical: canonicalPath,
+    },
+    robots: noIndex
+      ? { index: false, follow: false }
+      : { index: true, follow: true },
+    openGraph: {
+      type,
+      url: fullUrl,
+      siteName: SITE_NAME,
+      title,
+      description,
+      images: [
+        {
+          url: image,
+          alt: imageAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image],
+    },
+  };
+}

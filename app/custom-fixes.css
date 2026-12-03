@@ -1,0 +1,153 @@
+/* Custom overrides to match the exact markup and SVG sizing */
+.t4s-action-icon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: var(--text-color, #262628);
+}
+
+.t4s-action-icon svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 1.6;
+}
+
+.t4s-cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: var(--accent-color, #007478);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.t4s-shipping-item svg {
+  width: 28px;
+  height: 28px;
+  color: var(--accent-color, #007478);
+  margin-bottom: 8px;
+} 
+
+/* Ensure drawer content has pure white background */
+ .t4s-drawer {
+  background: #ffffff !important;
+} 
+
+/* Ensure modal dialog is cleanly styled */
+.t4s-modal-dialog {
+  background: #ffffff !important;
+}
+
+/* Mobile Hamburger button hidden on desktop */
+.t4s-mobile-menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+}
+
+@media (max-width: 1024px) {
+  .t4s-mobile-menu-btn {
+    display: block;
+  }
+  .t4s-main-nav {
+    display: none;
+  }
+} 
+
+/* 3-column reviews grid on desktop */
+ @media (min-width: 1024px) {
+  .t4s-reviews-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+} 
+
+/* Quick View modal — mobile stacking */
+ @media (max-width: 768px) {
+  .t4s-modal-dialog {
+    grid-template-columns: 1fr;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+} 
+
+/* Announcement bar marquee */
+ .top-bar-marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+.top-bar-track {
+  display: flex;
+  animation: marquee-scroll 35s linear infinite;
+  white-space: nowrap;
+}
+
+.top-bar-item {
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+} 
+
+/* Product card Quick View button — ensure z-index above overlay link (uses style.css definition) */
+/* NOTE: .t4s-product-btns is fully defined in style.css — no override needed */
+
+/* Mobile product grid: 2 columns */
+@media (max-width: 600px) {
+  .t4s-product-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px;
+  }
+  .t4s-shipping-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Announcement bar scroll animation */
+ .top-bar-track {
+  display: flex;
+  animation: marquee 30s linear infinite;
+  white-space: nowrap;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+} 
+
+/* Featured product section improvements */
+ .t4s-featured-pr-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .t4s-featured-pr-grid {
+    grid-template-columns: 1fr;
+  }
+  .t4s-featured-pr-section .t4s-pr-gallery {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+

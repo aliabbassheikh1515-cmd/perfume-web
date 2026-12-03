@@ -1,26 +1,146 @@
+
 @import "tailwindcss";
+@source "../src";
+@source "../app";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F7F3EC;
+  --foreground: #4A001F;
 }
 
+/* Tailwind v4 theme configuration */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --font-display: var(--font-primary);
+  --font-sans: var(--font-primary);
+
+  --color-ivory: #F7F3EC;
+  --color-ivory-dark: #EFE9DF;
+  --color-espresso: #4A001F;
+  --color-taupe: #8F8174;
+  --color-champagne: #B89B62;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  --font-primary: "Fustat", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-serif, .font-display {
+    font-family: var(--font-primary);
+  }
+
+  h1 {
+    font-size: 50px;
+    font-weight: 400;
+    line-height: 70px;
+    letter-spacing: normal;
+  }
+
+  h2 {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 40px;
+    letter-spacing: normal;
+  }
+
+  h3 {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 16.5px;
+    letter-spacing: 2px;
+  }
+
+  p {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: normal;
+  }
+
+  a {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: normal;
+  }
+
+  button {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+    letter-spacing: normal;
+  }
+
+  label {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19.6px;
+    letter-spacing: normal;
+  }
+
+  span {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: normal;
+  }
+
+  div {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22.4px;
+    letter-spacing: normal;
+  }
+
+  li {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22.4px;
+    letter-spacing: normal;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.font-display {
+  font-family: var(--font-primary);
 }
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.watermark-text {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 0.8;
+  user-select: none;
+}
+
