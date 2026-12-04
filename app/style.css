@@ -114,6 +114,15 @@ button {
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
+
+@media screen and (max-width: 640px) {
+  .hero-arrow {
+    top: 50% !important;
+  }
+}
+
+
+
 .hero-arrow:hover {
   color: #4A001F;
 }
@@ -264,7 +273,19 @@ button {
 /* Mobile */
 @media (max-width: 480px) {
   .t4s-hero-slider {
-    height: 350px;
+    height: 350px !important;
+    overflow: hidden;
+  }
+
+  .t4s-hero-slider .t4s-slide {
+    height: 350px !important;
+  }
+
+  .t4s-hero-slider img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center center !important;
   }
 }
 

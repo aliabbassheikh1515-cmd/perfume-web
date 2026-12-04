@@ -34,7 +34,7 @@ const icons = {
 };
 
 const defaultItems: ShippingItem[] = [
-  { icon: icons.customerCare, title: "Customer Care", subtitle: "+92 303 33 22 777" },
+  { icon: icons.customerCare, title: "Customer Care", subtitle: "+92 31049 49177" },
   { icon: icons.fastDelivery, title: "Fast Delivery", subtitle: "Nationwide Shipping" },
   { icon: icons.genuine, title: "Genuine Products", subtitle: "100% Guarantee" },
   { icon: icons.securePayment, title: "100% Secure Payment", subtitle: "Secure Shopping Guarantee" },

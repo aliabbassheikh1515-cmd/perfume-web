@@ -1,13 +1,15 @@
 import React from "react";
+import dynamic from "next/dynamic";
 import HeroSlider from "@/src/components/sections/HeroSlider";
 import ProductSection from "@/src/components/sections/ProductSection";
-import FeaturedProductSection from "@/src/components/sections/FeaturedProductSection";
-import TrendingTabsSection from "@/src/components/sections/TrendingTabsSection";
-import CustomerReviews from "@/src/components/sections/CustomerReviews";
-import ShippingFeatures from "@/src/components/sections/ShippingFeatures";
 import { AMD_DATA } from "@/src/data/catalog";
-import { FAQSection } from "@/src/components/sections/FaqSection";
-import BrandsSection from "@/src/components/sections/BrandsSection";
+
+const FeaturedProductSection = dynamic(() => import("@/src/components/sections/FeaturedProductSection"));
+const TrendingTabsSection = dynamic(() => import("@/src/components/sections/TrendingTabsSection"));
+const CustomerReviews = dynamic(() => import("@/src/components/sections/CustomerReviews"));
+const ShippingFeatures = dynamic(() => import("@/src/components/sections/ShippingFeatures"));
+const FAQSection = dynamic(() => import("@/src/components/sections/FaqSection").then((m) => m.FAQSection));
+const BrandsSection = dynamic(() => import("@/src/components/sections/BrandsSection"));
 
 export default function HomePage() {
   const sortedNewArrivals = [...AMD_DATA.newArrivals].sort((a, b) => {

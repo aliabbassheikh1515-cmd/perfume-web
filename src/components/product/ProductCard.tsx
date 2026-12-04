@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Product } from "@/src/types";
 import { useCart } from "@/src/context/CartContext";
 import { getProductCollectionSlug, getProductHref } from "@/src/lib/products";
@@ -35,17 +36,21 @@ export default function ProductCard({ product }: ProductCardProps) {
         <div className="t4s-product-inner t4s-pr t4s-oh">
           <div className="t4s-product-img t4s_ratio is-show-img2" style={{ "--t4s-aspect-ratio": "150%" } as React.CSSProperties}>
             {/* Main Primary Image */}
-            <img
+            <Image
               className="t4s-product-main-img"
               src={product.image}
               alt={product.title}
+              fill
+              sizes="(max-width: 639px) 50vw, (max-width: 1023px) 25vw, 300px"
               loading="lazy"
             />
             {/* Secondary Hover Image */}
-            <img
+            <Image
               className="t4s-product-hover-img"
               src={product.hoverImage || product.image}
               alt={product.title}
+              fill
+              sizes="(max-width: 639px) 50vw, (max-width: 1023px) 25vw, 300px"
               loading="lazy"
             />
           </div>

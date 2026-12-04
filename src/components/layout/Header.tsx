@@ -73,20 +73,6 @@ export default function Header({
       <header
         className={`top-0 z-40 w-full bg-white backdrop-blur-md border-b border-[#241E1A]/10 ${className}`}
       >
-        {/* {isPromoVisible && (
-        <div className="h-8 px-4 bg-[#3B0A16] text-[#F7F3EC] flex items-center justify-between text-xs tracking-[0.06em]">
-          <span className="w-6" aria-hidden="true" />
-          <p className="truncate text-center">{promoMessage}</p>
-          <button
-            type="button"
-            onClick={() => setPromoDismissed(true)}
-            aria-label="Dismiss announcement"
-            className="w-6 h-6 flex items-center justify-center text-[#F7F3EC]/70 hover:text-white transition-colors cursor-pointer shrink-0"
-          >
-            <X className="w-3.5 h-3.5" />
-          </button>
-        </div>
-      )} */}
         <TopBar />
 
         <div className="mx-auto w-full max-w-[1440px] px-3 sm:px-6 lg:px-8 h-20 sm:h-20 flex items-center justify-between gap-2 sm:gap-4 lg:gap-8">
@@ -106,7 +92,7 @@ export default function Header({
               className="flex items-center shrink-0"
             >
               <Image
-                src="/brand-logo/Burgundy-Buraq-Horse-Logo.jpg"
+                src="/brand-logo/Burgundy-Buraq-Horse-Logo.webp"
                 alt={brandName}
                 width={140}
                 height={44}

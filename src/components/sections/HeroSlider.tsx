@@ -8,40 +8,40 @@ import { motion } from "motion/react";
 
 const slides = [
   {
-    image: "/hero-sliders/Buraq-Timeless-Elegance-Hero-Banner.webp",
-    mobileImage: "/hero-sliders/mobile/Buraq-Scent-Elegance.png",
+    image: "/hero-sliders/Buraq Timeless Elegance Banner.webp",
+    mobileImage: "/hero-sliders/mobile/Buraq Collection_ Timeless Elegance.webp",
     sub: "Power wrapped in desire",
     title: "WHERE QUEENS RISE AND LEGENDS BEGIN",
     cta: "Discover The Legacy",
     link: "/#best-sellers"
   },
   {
-    image: "/hero-sliders/J.-Fragrances-Collection-Trio.png",
-    mobileImage: "/hero-sliders/mobile/Janan Fragrances Collection Trio.png",
+    image: "/hero-sliders/J. Fragrances Collection Display.webp",
+    mobileImage: "/hero-sliders/mobile/J Fragrances_ Our Collection.webp",
     sub: "Beyond The Ordinary",
     // title: "SOFT AS TWILIGHT, RICH AS THE NIGHT",
     cta: "Embrace the Dusk",
     link: "/#best-sellers"
   },
   {
-    image: "/hero-sliders/The-Fragrance-Collection.png",
-    mobileImage: "/hero-sliders/mobile/The Signature Collection Perfume Poster.png",
+    image: "/hero-sliders/The-Fragrance-Collection.webp",
+    mobileImage: "/hero-sliders/mobile/The Signature Collection Perfume Ad.webp",
     sub: "Embrace Modern Refinement",
     // title: "BORN IN SIMPLICITY, CRAFTED FOR DISTINCTION",
     cta: "Explore Tonic",
     link: "/#best-sellers"
   },
   {
-    image: "/hero-sliders/Hawas-Ice-Frosted-Fragrance-Showcase.png",
-    mobileImage: "/hero-sliders/mobile/Hawas Ice_ Frozen Luxury Fragrance.png",
+    image: "/hero-sliders/Hawas-Ice-Frosted-Fragrance-Showcase.webp",
+    mobileImage: "/hero-sliders/mobile/Hawas Ice_ Frozen Mountain Fragrance.webp",
     sub: "An ode to effortless elegance",
     // title: "WHERE SOFT DESIRES TURN INTO LASTING MEMORIES",
     cta: "Discover Aveline",
     link: "/#new-arrivals"
   },
   {
-    image: "/hero-sliders/Liquid-Brun-New-Arrival-Collection.png",
-    mobileImage: "/hero-sliders/mobile/French Avenue Liquid Brun Advertisement.png",
+    image: "/hero-sliders/Liquid-Brun-New-Arrival-Collection.webp",
+    mobileImage: "/hero-sliders/mobile/Liquid Brun Luxury Perfume Advertisement.webp",
     sub: "Crafted for the fearless",
     // title: "WHERE SMOKE RISES AND LEGENDS AWAKEN",
     cta: "Unveil The Power",
@@ -74,17 +74,11 @@ export default function HeroSlider() {
               className="t4s-hero-bg"
               src={s.image}
               alt={s.title || s.sub || "Buraq Collection"}
+              fetchPriority={idx === 0 ? "high" : "auto"}
+              loading={idx === 0 ? "eager" : "lazy"}
+              decoding={idx === 0 ? "sync" : "async"}
             />
           </picture>
-          {/* <div className="t4s-hero-overlay">
-            <div className="t4s-hero-content">
-              <div className="t4s-hero-sub">{s.sub}</div>
-              <h2 className="t4s-hero-title">{s.title}</h2>
-              <Link href={s.link} className="t4s-hero-cta">
-                {s.cta} &rarr;
-              </Link>
-            </div>
-          </div> */}
         </div>
       ))}
 

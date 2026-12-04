@@ -35,11 +35,21 @@ const playfairDisplay = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Buraq Collection | Authentic Luxury Fragrances in Pakistan",
+    default: "Buraq Collection — 100% Original Branded Perfumes at Wholesale Rates",
     template: "%s | Buraq Collection",
   },
   description:
-    "Official online store for Buraq Collection in Pakistan. Discover 100% original branded perfumes at wholesale rates including Lattafa Khamrah, Liquid Brun, Afnan Supremacy, Hawas Ice, and J. Jannan.",
+    "Shop 100% original designer and Arabian branded perfumes in Pakistan at unbeatable wholesale rates, with fast delivery across all Pakistan.",
+  keywords: [
+    "original branded perfumes Pakistan",
+    "wholesale perfumes Pakistan",
+    "Buraq Collection",
+    "authentic designer fragrances Pakistan",
+    "Arabian perfumes wholesale",
+  ],
+  applicationName: "Buraq Collection",
+  creator: "Buraq Collection",
+  publisher: "Buraq Collection",
   alternates: {
     canonical: "/",
   },
@@ -49,23 +59,24 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
+    locale: "en_PK",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "Buraq Collection | Authentic Luxury Fragrances in Pakistan",
+    title: "Buraq Collection — 100% Original Branded Perfumes at Wholesale Rates",
     description:
-      "Official online store for Buraq Collection in Pakistan. Shop 100% original designer and Arabian perfumes at wholesale rates.",
+      "Shop 100% original designer and Arabian branded perfumes in Pakistan at unbeatable wholesale rates, with fast delivery across all Pakistan.",
     images: [
       {
         url: DEFAULT_OG_IMAGE,
-        alt: "Buraq Collection — Authentic Luxury Fragrances in Pakistan",
+        alt: "Buraq Collection — 100% Original Branded Perfumes at Wholesale Rates",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Buraq Collection | Authentic Luxury Fragrances in Pakistan",
+    title: "Buraq Collection — 100% Original Branded Perfumes at Wholesale Rates",
     description:
-      "Shop 100% original branded perfumes in Pakistan at wholesale rates.",
+      "Shop 100% original designer and Arabian branded perfumes in Pakistan at unbeatable wholesale rates, with fast delivery across all Pakistan.",
     images: [DEFAULT_OG_IMAGE],
   },
 };

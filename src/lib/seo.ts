@@ -6,7 +6,7 @@ export const SITE_URL =
 
 export const SITE_NAME = "Buraq Collection";
 export const DEFAULT_OG_IMAGE =
-  "/brand-logo/Lg-Burgundy-Buraq-Collection-Perfume-Logo.png";
+  "/brand-logo/Lg-Burgundy-Buraq-Collection-Perfume-Logo.webp";
 
 interface BuildMetadataInput {
   title: string;
@@ -41,6 +41,7 @@ export function buildMetadata({
       : { index: true, follow: true },
     openGraph: {
       type,
+      locale: "en_PK",
       url: fullUrl,
       siteName: SITE_NAME,
       title,
