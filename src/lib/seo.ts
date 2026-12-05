@@ -5,8 +5,7 @@ export const SITE_URL =
   "https://buraqcollection.store";
 
 export const SITE_NAME = "Buraq Collection";
-export const DEFAULT_OG_IMAGE =
-  "/brand-logo/Burgundy-Buraq-Horse-Logo.webp";
+export const DEFAULT_OG_IMAGE = "/brand-logo/Burgundy-Buraq-Horse-Logo.webp";
 
 interface BuildMetadataInput {
   title: string;
@@ -48,7 +47,9 @@ export function buildMetadata({
       description,
       images: [
         {
-          url: image,
+          url: image.startsWith("http") ? image : `${SITE_URL}${image}`,
+          width: 1200,
+          height: 630,
           alt: imageAlt,
         },
       ],

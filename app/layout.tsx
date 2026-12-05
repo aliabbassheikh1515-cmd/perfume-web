@@ -72,6 +72,14 @@ export const metadata: Metadata = {
       },
     ],
   },
+  icons: {
+    icon: [
+      {
+        url: "/favicon.ico",
+        type: "image/x-icon",
+      },
+    ],
+  },
   twitter: {
     card: "summary_large_image",
     title: "Buraq Collection — 100% Original Branded Perfumes at Wholesale Rates",
