@@ -34,7 +34,7 @@ export default function ProductCard({ product }: ProductCardProps) {
     <div className="t4s-product t4s-pr-grid t4s-pr-style1 t4s-product-card" data-id={product.id}>
       <div className="t4s-product-wrapper">
         <div className="t4s-product-inner t4s-pr t4s-oh">
-          <div className="t4s-product-img t4s_ratio is-show-img2" style={{ "--t4s-aspect-ratio": "150%" } as React.CSSProperties}>
+          <div className="t4s-product-img t4s_ratio is-show-img2" >
             {/* Main Primary Image */}
             <Image
               className="t4s-product-main-img"

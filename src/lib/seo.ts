@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
-  "https://buraqcollection.pk";
+  "https://buraqcollection.store";
 
 export const SITE_NAME = "Buraq Collection";
 export const DEFAULT_OG_IMAGE =
-  "/brand-logo/Lg-Burgundy-Buraq-Collection-Perfume-Logo.webp";
+  "/brand-logo/Burgundy-Buraq-Horse-Logo.webp";
 
 interface BuildMetadataInput {
   title: string;
@@ -23,7 +23,7 @@ export function buildMetadata({
   description,
   path,
   image = DEFAULT_OG_IMAGE,
-  imageAlt = "Buraq Collection — Authentic Luxury Fragrances in Pakistan",
+  imageAlt = "Buraq Collection — 100% Original Branded Perfumes at Wholesale Rates in Pakistan",
   type = "website",
   noIndex = false,
 }: BuildMetadataInput): Metadata {
