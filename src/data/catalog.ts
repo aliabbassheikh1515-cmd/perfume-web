@@ -47,37 +47,6 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "aromaProfile": "Warm Spicy, Sweet Gourmand, Amber",
     "frequentlyBoughtTogether": []
   },
-  "french-avenue-liquid-brfun": {
-    "orderNo": 2,
-    "isBestSeller": true,
-    "id": 314,
-    "slug": "french-avenue-liquid-brun",
-    "title": "French Avenue Liquid Brun",
-    "category": "UNISEX",
-    "gender": "Unisex",
-    "price": "Rs 12,500",
-    "priceNum": 12500,
-    "image": "/assets1/liquid-brun.webp",
-    "hoverImage": "/assets1/liquid-brun.webp",
-    "inStock": true,
-    "description": "Warm, spicy, and gourmand unisex Eau de Parfum with rich cinnamon, cardamom, praline, and bourbon vanilla.",
-    "sku": "UNI-LB-314",
-    "brand": "",
-    "barcode": "UNI-LB-314",
-    "size": "100ML / 3.4 FL.OZ",
-    "viewingCount": 15,
-    "images": [
-      "/assets1/liquid-brun.webp"
-    ],
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "scentStory": "",
-    "aromaProfile": "",
-    "frequentlyBoughtTogether": []
-  },
   "afnan-supremacy-collector-edition": {
     "orderNo": 3,
     "isBestSeller": true,
@@ -548,6 +517,37 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "description": "A bold unisex Eau de Parfum by Lattafa crafted by master perfumer Quentin Bisch, blending rich saffron, spiced plum liquor, and warm cinnamon over a deep amber and tonka bean base.",
     "scentStory": "Warm, spicy, and unapologetically bold.",
     "aromaProfile": "Amber, Warm Spicy, Fruity, Sweet",
+    "frequentlyBoughtTogether": []
+  },
+  "french-avenue-liquid-brfun": {
+    "orderNo": 2,
+    "isBestSeller": true,
+    "id": 314,
+    "slug": "french-avenue-liquid-brun",
+    "title": "French Avenue Liquid Brun",
+    "category": "UNISEX",
+    "gender": "Unisex",
+    "price": "Rs 12,500",
+    "priceNum": 12500,
+    "image": "/assets1/liquid-brun.webp",
+    "hoverImage": "/assets1/liquid-brun.webp",
+    "inStock": true,
+    "description": "Warm, spicy, and gourmand unisex Eau de Parfum with rich cinnamon, cardamom, praline, and bourbon vanilla.",
+    "sku": "UNI-LB-314",
+    "brand": "",
+    "barcode": "UNI-LB-314",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 15,
+    "images": [
+      "/assets1/liquid-brun.webp"
+    ],
+    "notes": {
+      "top": [],
+      "middle": [],
+      "base": []
+    },
+    "scentStory": "",
+    "aromaProfile": "",
     "frequentlyBoughtTogether": []
   },
   "j-jannan-pour-femme": {
