@@ -51,17 +51,18 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "orderNo": 2,
     "isBestSeller": true,
     "id": 314,
-    "slug": "french-avenue-liquid-brfun",
+    "slug": "french-avenue-liquid-brun",
     "title": "French Avenue Liquid Brun",
     "category": "UNISEX",
+    "gender": "Unisex",
     "price": "Rs 12,500",
     "priceNum": 12500,
     "image": "/assets1/liquid-brun.webp",
     "hoverImage": "/assets1/liquid-brun.webp",
     "inStock": true,
+    "description": "Warm, spicy, and gourmand unisex Eau de Parfum with rich cinnamon, cardamom, praline, and bourbon vanilla.",
     "sku": "UNI-LB-314",
     "brand": "",
-    "gender": "Unisex",
     "barcode": "UNI-LB-314",
     "size": "100ML / 3.4 FL.OZ",
     "viewingCount": 15,
@@ -73,7 +74,6 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
       "middle": [],
       "base": []
     },
-    "description": "",
     "scentStory": "",
     "aromaProfile": "",
     "frequentlyBoughtTogether": []
@@ -594,6 +594,52 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "description": "An elegant feminine Eau de Parfum with sparkling bergamot, delicate rose, jasmine, and creamy vanilla.",
     "scentStory": "Soft, radiant, and effortlessly sophisticated.",
     "aromaProfile": "Floral, Sweet, Musky",
+    "frequentlyBoughtTogether": []
+  },
+  "club-de-nuit-intense-man": {
+    "orderNo": 14,
+    "isBestSeller": true,
+    "id": 370,
+    "slug": "club-de-nuit-intense-man",
+    "title": "club-de-nuit-intense-man",
+    "category": "MEN",
+    "price": "Rs 11,000",
+    "priceNum": 11000,
+    "image": "/assets1/Armaf Club de Nuit Intense Man Bottle.webp",
+    "hoverImage": "/assets1/Armaf Club de Nuit Intense Man Bottle.webp",
+    "inStock": true,
+    "sku": "CL-321",
+    "brand": "Armaf",
+    "gender": "Men",
+    "barcode": "CL-321",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 16,
+    "images": [
+      "/assets1/Armaf Club de Nuit Intense Man Bottle.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Berot",
+          "img": "/assets1/Armaf Club de Nuit Intense Man Bottle.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Rose ",
+          "img": "/assets1/Armaf Club de Nuit Intense Man Bottle.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Van Musk",
+          "img": "/assets1/Armaf Club de Nuit Intense Man Bottle.webp"
+        }
+      ]
+    },
+    "description": "An elegant Eau de Parfum featuring sparkling bergamot, delicate rose, beautiful jasmine, and creamy vanilla. A sophisticated blend that creates a fresh, floral, and irresistibly warm fragrance, perfect for everyday wear and special occasions.",
+    "scentStory": "Soft, isticated.",
+    "aromaProfile": "Fl, Musky",
     "frequentlyBoughtTogether": []
   }
 };

@@ -34,6 +34,8 @@ export default function ProductSection({
     : products;
   const hasMore = isLimitedSection && visibleCount < products.length;
 
+  console.log(products)
+
   return (
     <section className="t4s-container-fluid" id={id}>
       {title && (
