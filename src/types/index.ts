@@ -9,10 +9,39 @@ export interface Product {
   hoverImage?: string;
   inStock?: boolean;
   sku?: string;
-  notes?: string;
+  notes?: string | {
+    top: PDPNoteItem[];
+    middle: PDPNoteItem[];
+    base: PDPNoteItem[];
+  };
   slug?: string;
   url?: string;
   createdAt?: string;
+}
+
+export interface UnifiedProduct extends Omit<Product, "notes"> {
+  orderNo: number;
+  isBestSeller: boolean;
+  slug: string;
+  category: string;
+  hoverImage: string;
+  inStock: boolean;
+  sku: string;
+  brand: string;
+  gender: string;
+  barcode: string;
+  size: string;
+  viewingCount: number;
+  images: string[];
+  notes: {
+    top: PDPNoteItem[];
+    middle: PDPNoteItem[];
+    base: PDPNoteItem[];
+  };
+  description: string;
+  scentStory: string;
+  aromaProfile: string;
+  frequentlyBoughtTogether: PDPProductDetail["frequentlyBoughtTogether"];
 }
 
 export interface PDPNoteItem {

@@ -111,7 +111,11 @@ export default function QuickViewModal() {
               marginBottom: "20px",
             }}
           >
-            {quickViewProduct.notes || "Dubai fine fragrance extraction."}
+            {(typeof quickViewProduct.notes === "string"
+              ? quickViewProduct.notes
+              : quickViewProduct.notes
+                ? [...quickViewProduct.notes.top, ...quickViewProduct.notes.middle, ...quickViewProduct.notes.base].map((n) => n.name).join(", ")
+                : "") || "Dubai fine fragrance extraction."}
           </p>
 
           <div style={{ display: "flex", gap: "12px", marginBottom: "12px" }}>

@@ -17,10 +17,15 @@ export default function SearchModal() {
     const q = query.trim().toLowerCase();
     if (!q) return allProducts.slice(0, 6);
     return allProducts.filter((p) => {
+      const notesText = typeof p.notes === "string"
+        ? p.notes
+        : p.notes
+          ? [...p.notes.top, ...p.notes.middle, ...p.notes.base].map((n) => n.name).join(", ")
+          : "";
       return (
         p.title.toLowerCase().includes(q) ||
         (p.category || "").toLowerCase().includes(q) ||
-        (p.notes || "").toLowerCase().includes(q) ||
+        notesText.toLowerCase().includes(q) ||
         (p.sku || "").toLowerCase().includes(q)
       );
     });
@@ -105,7 +110,9 @@ export default function SearchModal() {
                   </p>
                   {product.notes && (
                     <p className="text-xs text-[#241E1A]/65 truncate mt-0.5">
-                      {product.notes}
+                      {typeof product.notes === "string"
+                        ? product.notes
+                        : [...product.notes.top, ...product.notes.middle, ...product.notes.base].map((n) => n.name).join(", ")}
                     </p>
                   )}
                 </div>

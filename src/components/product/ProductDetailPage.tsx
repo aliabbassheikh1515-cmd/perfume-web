@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { AMD_PDP_CATALOG } from "@/src/data/catalog";
+import { PRODUCT_CATALOG } from "@/src/data/catalog";
 import { useCart } from "@/src/context/CartContext";
 import { getWhatsAppOrderUrl } from "@/src/lib/whatsapp";
 
@@ -24,7 +24,7 @@ export default function ProductDetailPage({ slug }: PDPProps) {
     });
     window.open(url, "_blank", "noopener,noreferrer");
   };
-  const product = AMD_PDP_CATALOG[slug] || AMD_PDP_CATALOG["lattafa-khamrah"];
+  const product = PRODUCT_CATALOG[slug] || PRODUCT_CATALOG["lattafa-khamrah"];
 
   const [activeImgIndex, setActiveImgIndex] = useState(0);
   const [qty, setQty] = useState(1);

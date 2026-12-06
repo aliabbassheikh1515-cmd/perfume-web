@@ -1,6 +1,10 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import ProductCard from "../product/ProductCard";
 import { Product } from "@/src/types";
+
+const INITIAL_BATCH_SIZE = 8;
 
 interface ProductSectionProps {
   id: string;
@@ -24,7 +28,11 @@ export default function ProductSection({
     id === "new-arrivals" ||
     title === "Best Sellers" ||
     title === "New Arrivals";
-  const displayedProducts = isLimitedSection ? products.slice(0, 8) : products;
+  const [visibleCount, setVisibleCount] = useState(INITIAL_BATCH_SIZE);
+  const displayedProducts = isLimitedSection
+    ? products.slice(0, visibleCount)
+    : products;
+  const hasMore = isLimitedSection && visibleCount < products.length;
 
   return (
     <section className="t4s-container-fluid" id={id}>
@@ -40,12 +48,15 @@ export default function ProductSection({
         ))}
       </div>
 
-      {loadMoreText && (
+      {loadMoreText && hasMore && (
         <div className="t4s-load-more-wrap">
           <button
             type="button"
             className="t4s-btn-load-more"
-            onClick={onLoadMore}
+            onClick={() => {
+              setVisibleCount((prev) => prev + INITIAL_BATCH_SIZE);
+              onLoadMore?.();
+            }}
           >
             {loadMoreText} &darr;
           </button>

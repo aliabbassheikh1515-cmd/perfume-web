@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { AMD_PDP_CATALOG } from "@/src/data/catalog";
+import { PRODUCT_CATALOG } from "@/src/data/catalog";
 import { SITE_URL } from "@/src/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route === "/" ? 1.0 : 0.8,
   }));
 
-  const productEntries: MetadataRoute.Sitemap = Object.keys(AMD_PDP_CATALOG).map(
+  const productEntries: MetadataRoute.Sitemap = Object.keys(PRODUCT_CATALOG).map(
     (slug) => ({
       url: `${SITE_URL}/products/${slug}`,
       lastModified: now,

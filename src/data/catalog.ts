@@ -1,442 +1,626 @@
-import { Product, PDPProductDetail } from "../types";
+import { UnifiedProduct } from "../types";
 
-const REAL_UNISEX_PRODUCTS: Product[] = [
-  {
-    id: 313,
-    title: "Lattafa Khamrah",
-    category: "UNISEX",
-    price: "Rs 8,500",
-    priceNum: 8500,
-    image: "/assets1/lattafa-khammrah-qahwa.webp",
-    hoverImage: "/assets1/lattafa-khammrah-qahwa.webp",
-    inStock: true,
-    sku: "UNI-LK-313",
-    notes: "Cinnamon, Nutmeg, Dates, Praline, Vanilla, Tonka Bean",
-    slug: "lattafa-khamrah",
-  },
-  {
-    id: 314,
-    title: "French Avenue Liquid Brun",
-    category: "UNISEX",
-    price: "Rs 12,500",
-    priceNum: 12500,
-    image: "/assets1/liquid-brun.webp",
-    hoverImage: "/assets1/liquid-brun.webp",
-    inStock: true,
-    sku: "UNI-LB-314",
-    notes: "Cinnamon, Orange Blossom, Bourbon Vanilla, Praline, Guaiac Wood",
-    slug: "french-avenue-liquid-brun",
-  },
-  {
-    id: 315,
-    title: "Afnan Supremacy Collector Edition",
-    category: "UNISEX",
-    price: "Rs 13600",
-    priceNum: 13600,
-    image: "/assets1/afnan-supermacy-collector-edition.webp",
-    hoverImage: "/assets1/afnan-supermacy-collector-edition.webp",
-    inStock: true,
-    sku: "UNI-AS-315",
-    notes: "Pineapple, Bergamot, White Flowers, Oakmoss, Ambergris",
-    slug: "afnan-supremacy-collector-edition",
-  },
-  {
-    id: 316,
-    title: "Afnan Night Out",
-    category: "UNISEX",
-    price: "Rs 13,300",
-    priceNum: 13300,
-    image: "/assets1/afnan-9pm-night-out.webp",
-    hoverImage: "/assets1/afnan-9pm-night-out.webp",
-    inStock: true,
-    sku: "UNI-AN-316",
-    notes: "Apple, Cinnamon, Lavender, Tonka Bean, Amber",
-    slug: "afnan-night-out",
-  },
-  {
-    id: 317,
-    title: "Lattafa Maahir Legacy",
-    category: "UNISEX",
-    price: "Rs 7,900",
-    priceNum: 7900,
-    image: "/assets1/lattafa-mahir-legacy.webp",
-    hoverImage: "/assets1/lattafa-mahir-legacy.webp",
-    inStock: true,
-    sku: "UNI-LM-317",
-    notes: "Lime, Mint, Grapefruit, Juniper, Vetiver, Ambroxan",
-    slug: "lattafa-maahir-legacy",
-  },
-  {
-    id: 318,
-    title: "Kaaf by Ahmed Al Maghribi",
-    category: "UNISEX",
-    price: "Rs 8,900",
-    priceNum: 8900,
-    image: "/assets1/kaaf-by-ahmed-al-maghribi.webp",
-    hoverImage: "/assets1/kaaf-by-ahmed-al-maghribi.webp",
-    inStock: true,
-    sku: "UNI-KA-318",
-    notes: "Red Fruits, Watermelon, Lavender, Sandalwood, White Musk",
-    slug: "kaaf-by-ahmed-al-maghribi",
-  },
-  {
-    id: 319,
-    title: "Hawas Ice",
-    category: "UNISEX",
-    price: "Rs 10,500",
-    priceNum: 10500,
-    image: "/assets1/hawas-ice.webp",
-    hoverImage: "/assets1/hawas-ice.webp",
-    inStock: true,
-    sku: "UNI-HI-319",
-    notes: "Frozen Apple, Italian Lemon, Star Anise, Plum, Musk, Amber",
-    slug: "hawas-ice",
-  },
-  {
-    id: 320,
-    title: "J. Jannan Gold Edition",
-    category: "UNISEX",
-    price: "Rs 6,200",
-    priceNum: 6200,
-    image: "/assets1/j.-Jannan-Gold-Edition..webp",
-    hoverImage: "/assets1/j.-Jannan-Gold-Edition..webp",
-    inStock: true,
-    sku: "UNI-JGE-320",
-    notes: "Saffron, Bergamot, Amber, Oud, Musk",
-    slug: "j-jannan-gold-edition",
-    createdAt: "2026-12-03T00:40:00+05:00",
-  },
-  {
-    id: 322,
-    title: "Lattafa Fakhar Black",
-    category: "UNISEX",
-    price: "Rs 7,500",
-    priceNum: 7500,
-    image: "/assets1/lattafa fakhar black.webp",
-    hoverImage: "/assets1/lattafa fakhar black.webp",
-    inStock: true,
-    sku: "UNI-LFB-322",
-    notes: "Apple, Bergamot, Ginger, Lavender, Sage, Tonka Bean",
-    slug: "lattafa-fakhar-black",
-    createdAt: "2026-12-04T19:08:00+05:00",
-  },
-  {
-    id: 323,
-    title: "Lattafa Bade’e Al Oud",
-    category: "UNISEX",
-    price: "Rs 7,670",
-    priceNum: 7670,
-    image: "/assets1/lattafa bade e al oud.webp",
-    hoverImage: "/assets1/lattafa bade e al oud.webp",
-    inStock: true,
-    sku: "UNI-LBA-323",
-    notes: "Saffron, Nutmeg, Lavender, Agarwood, Patchouli, Musk",
-    slug: "lattafa-badee-al-oud",
-    createdAt: "2026-12-04T19:08:01+05:00",
-  },
-];
-
-const REAL_WOMEN_PRODUCTS: Product[] = [
-  {
-    id: 321,
-    title: "J. Jannan Pour Femme",
-    category: "WOMEN",
-    price: "Rs 6,200",
-    priceNum: 6200,
-    image: "/assets1/j.-jannan-pour-femme.webp",
-    hoverImage: "/assets1/j.-jannan-pour-femme.webp",
-    inStock: true,
-    sku: "WOM-JPF-321",
-    notes: "Bergamot, Rose, Jasmine, Vanilla, White Musk",
-    slug: "j-jannan-pour-femme",
-    createdAt: "2026-12-03T00:40:01+05:00",
-  },
-];
-
-export const AMD_DATA: {
-  bestSellers: Product[];
-  newArrivals: Product[];
-  vintageCarousel: Product[];
-  trendingTabs: {
-    men: Product[];
-    women: Product[];
-    unisex: Product[];
-  };
-} = {
-  bestSellers: [...REAL_UNISEX_PRODUCTS, ...REAL_WOMEN_PRODUCTS],
-  newArrivals: [...REAL_UNISEX_PRODUCTS, ...REAL_WOMEN_PRODUCTS],
-  vintageCarousel: [],
-  trendingTabs: {
-    men: [],
-    women: REAL_WOMEN_PRODUCTS,
-    unisex: REAL_UNISEX_PRODUCTS,
-  },
-};
-
-export const AMD_PDP_CATALOG: Record<string, PDPProductDetail> = {
+export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
   "lattafa-khamrah": {
-    id: 313,
-    slug: "lattafa-khamrah",
-    title: "Lattafa Khamrah",
-    price: "Rs 8,500",
-    priceNum: 8500,
-    brand: "Lattafa",
-    gender: "Unisex",
-    barcode: "UNI-LK-313",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 18,
-    image: "/assets1/lattafa-khammrah-qahwa.webp",
-    images: ["/assets1/lattafa-khammrah-qahwa.webp"],
-    notes: {
-      top: [{ name: "Cinnamon & Nutmeg", img: "/assets1/lattafa-khammrah-qahwa.webp" }],
-      middle: [{ name: "Dates & Praline", img: "/assets1/lattafa-khammrah-qahwa.webp" }],
-      base: [{ name: "Vanilla & Tonka Bean", img: "/assets1/lattafa-khammrah-qahwa.webp" }],
+    "orderNo": 1,
+    "isBestSeller": true,
+    "id": 313,
+    "slug": "lattafa-khamrah",
+    "title": "Lattafa Khamrah",
+    "category": "UNISEX",
+    "price": "Rs 8,500",
+    "priceNum": 8500,
+    "image": "/assets1/lattafa-khammrah-qahwa.webp",
+    "hoverImage": "/assets1/lattafa-khammrah-qahwa.webp",
+    "inStock": true,
+    "sku": "UNI-LK-313",
+    "brand": "Lattafa",
+    "gender": "Unisex",
+    "barcode": "UNI-LK-313",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 18,
+    "images": [
+      "/assets1/lattafa-khammrah-qahwa.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Cinnamon & Nutmeg",
+          "img": "/assets1/lattafa-khammrah-qahwa.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Dates & Praline",
+          "img": "/assets1/lattafa-khammrah-qahwa.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Vanilla & Tonka Bean",
+          "img": "/assets1/lattafa-khammrah-qahwa.webp"
+        }
+      ]
     },
-    description: "Warm, spicy, and gourmand unisex Eau de Parfum with rich cinnamon, dates, praline, and vanilla.",
-    scentStory: "A decadent oriental gourmand signature crafted for memorable evenings.",
-    aromaProfile: "Warm Spicy, Sweet Gourmand, Amber",
-    frequentlyBoughtTogether: [],
+    "description": "Warm, spicy, and gourmand unisex Eau de Parfum with rich cinnamon, dates, praline, and vanilla.",
+    "scentStory": "A decadent oriental gourmand signature crafted for memorable evenings.",
+    "aromaProfile": "Warm Spicy, Sweet Gourmand, Amber",
+    "frequentlyBoughtTogether": []
   },
-  "french-avenue-liquid-brun": {
-    id: 314,
-    slug: "french-avenue-liquid-brun",
-    title: "French Avenue Liquid Brun",
-    price: "Rs 12500",
-    priceNum: 12500,
-    brand: "French Avenue",
-    gender: "Unisex",
-    barcode: "UNI-LB-314",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 14,
-    image: "/assets1/liquid-brun.webp",
-    images: ["/assets1/liquid-brun.webp"],
-    notes: {
-      top: [{ name: "Cinnamon & Bergamot", img: "/assets1/liquid-brun.webp" }],
-      middle: [{ name: "Bourbon Vanilla & Elemi", img: "/assets1/liquid-brun.webp" }],
-      base: [{ name: "Praline & Guaiac Wood", img: "/assets1/liquid-brun.webp" }],
+  "french-avenue-liquid-brfun": {
+    "orderNo": 2,
+    "isBestSeller": true,
+    "id": 314,
+    "slug": "french-avenue-liquid-brfun",
+    "title": "French Avenue Liquid Brun",
+    "category": "UNISEX",
+    "price": "Rs 12,500",
+    "priceNum": 12500,
+    "image": "/assets1/liquid-brun.webp",
+    "hoverImage": "/assets1/liquid-brun.webp",
+    "inStock": true,
+    "sku": "UNI-LB-314",
+    "brand": "",
+    "gender": "Unisex",
+    "barcode": "UNI-LB-314",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 15,
+    "images": [
+      "/assets1/liquid-brun.webp"
+    ],
+    "notes": {
+      "top": [],
+      "middle": [],
+      "base": []
     },
-    description: "Smooth, creamy vanilla and spiced woods blended into a refined unisex extrait.",
-    scentStory: "Velvety warmth balanced with crisp aromatic spice.",
-    aromaProfile: "Vanilla, Woody, Warm Spicy",
-    frequentlyBoughtTogether: [],
+    "description": "",
+    "scentStory": "",
+    "aromaProfile": "",
+    "frequentlyBoughtTogether": []
   },
   "afnan-supremacy-collector-edition": {
-    id: 315,
-    slug: "afnan-supremacy-collector-edition",
-    title: "Afnan Supremacy Collector Edition",
-    price: "Rs 13600",
-    priceNum: 13600,
-    brand: "Afnan",
-    gender: "Unisex",
-    barcode: "UNI-AS-315",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 21,
-    image: "/assets1/afnan-supermacy-collector-edition.webp",
-    images: ["/assets1/afnan-supermacy-collector-edition.webp"],
-    notes: {
-      top: [{ name: "Pineapple & Bergamot", img: "/assets1/afnan-supermacy-collector-edition.webp" }],
-      middle: [{ name: "White Flowers & Birch", img: "/assets1/afnan-supermacy-collector-edition.webp" }],
-      base: [{ name: "Oakmoss & Ambergris", img: "/assets1/afnan-supermacy-collector-edition.webp" }],
+    "orderNo": 3,
+    "isBestSeller": true,
+    "id": 315,
+    "slug": "afnan-supremacy-collector-edition",
+    "title": "Afnan Supremacy Collector Edition",
+    "category": "UNISEX",
+    "price": "Rs 13600",
+    "priceNum": 13600,
+    "image": "/assets1/afnan-supermacy-collector-edition.webp",
+    "hoverImage": "/assets1/afnan-supermacy-collector-edition.webp",
+    "inStock": true,
+    "sku": "UNI-AS-315",
+    "brand": "Afnan",
+    "gender": "Unisex",
+    "barcode": "UNI-AS-315",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 21,
+    "images": [
+      "/assets1/afnan-supermacy-collector-edition.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Pineapple & Bergamot",
+          "img": "/assets1/afnan-supermacy-collector-edition.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "White Flowers & Birch",
+          "img": "/assets1/afnan-supermacy-collector-edition.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Oakmoss & Ambergris",
+          "img": "/assets1/afnan-supermacy-collector-edition.webp"
+        }
+      ]
     },
-    description: "Bold fruity-chypre collector edition with smoky woods and lasting ambergris.",
-    scentStory: "A statement fragrance celebrating depth, projection, and longevity.",
-    aromaProfile: "Fruity, Woody, Smoky",
-    frequentlyBoughtTogether: [],
+    "description": "Bold fruity-chypre collector edition with smoky woods and lasting ambergris.",
+    "scentStory": "A statement fragrance celebrating depth, projection, and longevity.",
+    "aromaProfile": "Fruity, Woody, Smoky",
+    "frequentlyBoughtTogether": []
   },
   "afnan-night-out": {
-    id: 316,
-    slug: "afnan-night-out",
-    title: "Afnan Night Out",
-    price: "Rs 13,300",
-    priceNum: 13300,
-    brand: "Afnan",
-    gender: "Unisex",
-    barcode: "UNI-AN-316",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 16,
-    image: "/assets1/afnan-9pm-night-out.webp",
-    images: ["/assets1/afnan-9pm-night-out.webp"],
-    notes: {
-      top: [{ name: "Apple & Cinnamon", img: "/assets1/afnan-9pm-night-out.webp" }],
-      middle: [{ name: "Orange Blossom & Lavender", img: "/assets1/afnan-9pm-night-out.webp" }],
-      base: [{ name: "Tonka Bean & Amber", img: "/assets1/afnan-9pm-night-out.webp" }],
+    "orderNo": 4,
+    "isBestSeller": true,
+    "id": 316,
+    "slug": "afnan-night-out",
+    "title": "Afnan Night Out",
+    "category": "UNISEX",
+    "price": "Rs 13,300",
+    "priceNum": 13300,
+    "image": "/assets1/afnan-9pm-night-out.webp",
+    "hoverImage": "/assets1/afnan-9pm-night-out.webp",
+    "inStock": true,
+    "sku": "UNI-AN-316",
+    "brand": "Afnan",
+    "gender": "Unisex",
+    "barcode": "UNI-AN-316",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 16,
+    "images": [
+      "/assets1/afnan-9pm-night-out.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Apple & Cinnamon",
+          "img": "/assets1/afnan-9pm-night-out.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Orange Blossom & Lavender",
+          "img": "/assets1/afnan-9pm-night-out.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Tonka Bean & Amber",
+          "img": "/assets1/afnan-9pm-night-out.webp"
+        }
+      ]
     },
-    description: "Vibrant evening fragrance pairing crisp apple and spice with sensual amber and tonka.",
-    scentStory: "Built for after-hours energy and effortless presence.",
-    aromaProfile: "Sweet, Aromatic, Amber",
-    frequentlyBoughtTogether: [],
+    "description": "Vibrant evening fragrance pairing crisp apple and spice with sensual amber and tonka.",
+    "scentStory": "Built for after-hours energy and effortless presence.",
+    "aromaProfile": "Sweet, Aromatic, Amber",
+    "frequentlyBoughtTogether": []
   },
   "lattafa-maahir-legacy": {
-    id: 317,
-    slug: "lattafa-maahir-legacy",
-    title: "Lattafa Maahir Legacy",
-    price: "Rs 7,900",
-    priceNum: 7900,
-    brand: "Lattafa",
-    gender: "Unisex",
-    barcode: "UNI-LM-317",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 12,
-    image: "/assets1/lattafa-mahir-legacy.webp",
-    images: ["/assets1/lattafa-mahir-legacy.webp"],
-    notes: {
-      top: [{ name: "Lime & Mint", img: "/assets1/lattafa-mahir-legacy.webp" }],
-      middle: [{ name: "Juniper & Rosemary", img: "/assets1/lattafa-mahir-legacy.webp" }],
-      base: [{ name: "Vetiver & Ambroxan", img: "/assets1/lattafa-mahir-legacy.webp" }],
+    "orderNo": 5,
+    "isBestSeller": true,
+    "id": 317,
+    "slug": "lattafa-maahir-legacy",
+    "title": "Lattafa Maahir Legacy",
+    "category": "UNISEX",
+    "price": "Rs 7,900",
+    "priceNum": 7900,
+    "image": "/assets1/lattafa-mahir-legacy.webp",
+    "hoverImage": "/assets1/lattafa-mahir-legacy.webp",
+    "inStock": true,
+    "sku": "UNI-LM-317",
+    "brand": "Lattafa",
+    "gender": "Unisex",
+    "barcode": "UNI-LM-317",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 12,
+    "images": [
+      "/assets1/lattafa-mahir-legacy.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Lime & Mint",
+          "img": "/assets1/lattafa-mahir-legacy.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Juniper & Rosemary",
+          "img": "/assets1/lattafa-mahir-legacy.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Vetiver & Ambroxan",
+          "img": "/assets1/lattafa-mahir-legacy.webp"
+        }
+      ]
     },
-    description: "Crisp citrus-aromatic unisex scent with invigorating mint, lime, and clean ambroxan.",
-    scentStory: "Fresh, metallic, and uplifting for daily wear.",
-    aromaProfile: "Citrus, Fresh Spicy, Aromatic",
-    frequentlyBoughtTogether: [],
+    "description": "Crisp citrus-aromatic unisex scent with invigorating mint, lime, and clean ambroxan.",
+    "scentStory": "Fresh, metallic, and uplifting for daily wear.",
+    "aromaProfile": "Citrus, Fresh Spicy, Aromatic",
+    "frequentlyBoughtTogether": []
   },
   "kaaf-by-ahmed-al-maghribi": {
-    id: 318,
-    slug: "kaaf-by-ahmed-al-maghribi",
-    title: "Kaaf by Ahmed Al Maghribi",
-    price: "Rs 8,900",
-    priceNum: 8900,
-    brand: "Ahmed Al Maghribi",
-    gender: "Unisex",
-    barcode: "UNI-KA-318",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 19,
-    image: "/assets1/kaaf-by-ahmed-al-maghribi.webp",
-    images: ["/assets1/kaaf-by-ahmed-al-maghribi.webp"],
-    notes: {
-      top: [{ name: "Red Fruits & Watermelon", img: "/assets1/kaaf-by-ahmed-al-maghribi.webp" }],
-      middle: [{ name: "Lavender & Lotus", img: "/assets1/kaaf-by-ahmed-al-maghribi.webp" }],
-      base: [{ name: "Sandalwood & White Musk", img: "/assets1/kaaf-by-ahmed-al-maghribi.webp" }],
+    "orderNo": 6,
+    "isBestSeller": true,
+    "id": 318,
+    "slug": "kaaf-by-ahmed-al-maghribi",
+    "title": "Kaaf by Ahmed Al Maghribi",
+    "category": "UNISEX",
+    "price": "Rs 8,900",
+    "priceNum": 8900,
+    "image": "/assets1/kaaf-by-ahmed-al-maghribi.webp",
+    "hoverImage": "/assets1/kaaf-by-ahmed-al-maghribi.webp",
+    "inStock": true,
+    "sku": "UNI-KA-318",
+    "brand": "Ahmed Al Maghribi",
+    "gender": "Unisex",
+    "barcode": "UNI-KA-318",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 19,
+    "images": [
+      "/assets1/kaaf-by-ahmed-al-maghribi.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Red Fruits & Watermelon",
+          "img": "/assets1/kaaf-by-ahmed-al-maghribi.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Lavender & Lotus",
+          "img": "/assets1/kaaf-by-ahmed-al-maghribi.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Sandalwood & White Musk",
+          "img": "/assets1/kaaf-by-ahmed-al-maghribi.webp"
+        }
+      ]
     },
-    description: "Clean, long-lasting aquatic-musky unisex fragrance with fresh fruit and sandalwood.",
-    scentStory: "Effortless freshness with remarkable all-day sillage.",
-    aromaProfile: "Fresh, Aquatic, Musky",
-    frequentlyBoughtTogether: [],
+    "description": "Clean, long-lasting aquatic-musky unisex fragrance with fresh fruit and sandalwood.",
+    "scentStory": "Effortless freshness with remarkable all-day sillage.",
+    "aromaProfile": "Fresh, Aquatic, Musky",
+    "frequentlyBoughtTogether": []
   },
   "hawas-ice": {
-    id: 319,
-    slug: "hawas-ice",
-    title: "Hawas Ice",
-    price: "Rs 10,500",
-    priceNum: 10500,
-    brand: "Rasasi",
-    gender: "Unisex",
-    barcode: "UNI-HI-319",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 22,
-    image: "/assets1/hawas-ice.webp",
-    images: ["/assets1/hawas-ice.webp"],
-    notes: {
-      top: [{ name: "Frozen Apple & Lemon", img: "/assets1/hawas-ice.webp" }],
-      middle: [{ name: "Plum & Cardamom", img: "/assets1/hawas-ice.webp" }],
-      base: [{ name: "Musk & Amber", img: "/assets1/hawas-ice.webp" }],
+    "orderNo": 7,
+    "isBestSeller": true,
+    "id": 319,
+    "slug": "hawas-ice",
+    "title": "Hawas Ice",
+    "category": "UNISEX",
+    "price": "Rs 10,500",
+    "priceNum": 10500,
+    "image": "/assets1/hawas-ice.webp",
+    "hoverImage": "/assets1/hawas-ice.webp",
+    "inStock": true,
+    "sku": "UNI-HI-319",
+    "brand": "Rasasi",
+    "gender": "Unisex",
+    "barcode": "UNI-HI-319",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 22,
+    "images": [
+      "/assets1/hawas-ice.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Frozen Apple & Lemon",
+          "img": "/assets1/hawas-ice.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Plum & Cardamom",
+          "img": "/assets1/hawas-ice.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Musk & Amber",
+          "img": "/assets1/hawas-ice.webp"
+        }
+      ]
     },
-    description: "Icy fresh and aromatic unisex Eau de Parfum with crisp apple, lemon, and warm musk.",
-    scentStory: "A cool, energetic twist on a modern classic.",
-    aromaProfile: "Fresh, Fruity, Aromatic",
-    frequentlyBoughtTogether: [],
+    "description": "Icy fresh and aromatic unisex Eau de Parfum with crisp apple, lemon, and warm musk.",
+    "scentStory": "A cool, energetic twist on a modern classic.",
+    "aromaProfile": "Fresh, Fruity, Aromatic",
+    "frequentlyBoughtTogether": []
   },
   "j-jannan-gold-edition": {
-    id: 320,
-    slug: "j-jannan-gold-edition",
-    title: "J. Jannan Gold Edition",
-    price: "Rs 6,200",
-    priceNum: 6200,
-    brand: "J.",
-    gender: "Unisex",
-    barcode: "UNI-JGE-320",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 18,
-    image: "/assets1/j.-Jannan-Gold-Edition..webp",
-    images: ["/assets1/j.-Jannan-Gold-Edition..webp"],
-    notes: {
-      top: [{ name: "Saffron & Bergamot", img: "/assets1/j.-Jannan-Gold-Edition..webp" }],
-      middle: [{ name: "Amber & Oud", img: "/assets1/j.-Jannan-Gold-Edition..webp" }],
-      base: [{ name: "Warm Musk", img: "/assets1/j.-Jannan-Gold-Edition..webp" }],
+    "orderNo": 8,
+    "isBestSeller": true,
+    "id": 320,
+    "slug": "j-jannan-gold-edition",
+    "title": "J. Jannan Gold Edition",
+    "category": "UNISEX",
+    "price": "Rs 6,200",
+    "priceNum": 6200,
+    "image": "/assets1/j.-Jannan-Gold-Edition..webp",
+    "hoverImage": "/assets1/j.-Jannan-Gold-Edition..webp",
+    "inStock": true,
+    "sku": "UNI-JGE-320",
+    "brand": "J.",
+    "gender": "Unisex",
+    "barcode": "UNI-JGE-320",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 18,
+    "images": [
+      "/assets1/j.-Jannan-Gold-Edition..webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Saffron & Bergamot",
+          "img": "/assets1/j.-Jannan-Gold-Edition..webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Amber & Oud",
+          "img": "/assets1/j.-Jannan-Gold-Edition..webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Warm Musk",
+          "img": "/assets1/j.-Jannan-Gold-Edition..webp"
+        }
+      ]
     },
-    description: "A rich, regal unisex fragrance blending saffron and bergamot with warm amber, oud, and musk.",
-    scentStory: "Crafted for timeless presence and evening elegance.",
-    aromaProfile: "Amber, Woody, Spicy",
-    frequentlyBoughtTogether: [],
-  },
-  "j-jannan-pour-femme": {
-    id: 321,
-    slug: "j-jannan-pour-femme",
-    title: "J. Jannan Pour Femme",
-    price: "Rs 6,200",
-    priceNum: 6200,
-    brand: "J.",
-    gender: "Women",
-    barcode: "WOM-JPF-321",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 16,
-    image: "/assets1/j.-jannan-pour-femme.webp",
-    images: ["/assets1/j.-jannan-pour-femme.webp"],
-    notes: {
-      top: [{ name: "Bergamot", img: "/assets1/j.-jannan-pour-femme.webp" }],
-      middle: [{ name: "Rose & Jasmine", img: "/assets1/j.-jannan-pour-femme.webp" }],
-      base: [{ name: "Vanilla & White Musk", img: "/assets1/j.-jannan-pour-femme.webp" }],
-    },
-    description: "An elegant feminine Eau de Parfum with sparkling bergamot, delicate rose, jasmine, and creamy vanilla.",
-    scentStory: "Soft, radiant, and effortlessly sophisticated.",
-    aromaProfile: "Floral, Sweet, Musky",
-    frequentlyBoughtTogether: [],
+    "description": "A rich, regal unisex fragrance blending saffron and bergamot with warm amber, oud, and musk.",
+    "scentStory": "Crafted for timeless presence and evening elegance.",
+    "aromaProfile": "Amber, Woody, Spicy",
+    "frequentlyBoughtTogether": []
   },
   "lattafa-fakhar-black": {
-    id: 322,
-    slug: "lattafa-fakhar-black",
-    title: "Lattafa Fakhar Black",
-    price: "Rs 7,500",
-    priceNum: 7500,
-    brand: "Lattafa",
-    gender: "Unisex",
-    barcode: "UNI-LFB-322",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 19,
-    image: "/assets1/lattafa fakhar black.webp",
-    images: ["/assets1/lattafa fakhar black.webp"],
-    notes: {
-      top: [{ name: "Apple, Bergamot & Ginger", img: "/assets1/lattafa fakhar black.webp" }],
-      middle: [{ name: "Lavender & Sage", img: "/assets1/lattafa fakhar black.webp" }],
-      base: [{ name: "Tonka Bean & Amberwood", img: "/assets1/lattafa fakhar black.webp" }],
+    "orderNo": 10,
+    "isBestSeller": true,
+    "id": 322,
+    "slug": "lattafa-fakhar-black",
+    "title": "Lattafa Fakhar Black",
+    "category": "UNISEX",
+    "price": "Rs 7,500",
+    "priceNum": 7500,
+    "image": "/assets1/lattafa fakhar black.webp",
+    "hoverImage": "/assets1/lattafa fakhar black.webp",
+    "inStock": true,
+    "sku": "UNI-LFB-322",
+    "brand": "Lattafa",
+    "gender": "Unisex",
+    "barcode": "UNI-LFB-322",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 19,
+    "images": [
+      "/assets1/lattafa fakhar black.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Apple, Bergamot & Ginger",
+          "img": "/assets1/lattafa fakhar black.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Lavender & Sage",
+          "img": "/assets1/lattafa fakhar black.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Tonka Bean & Amberwood",
+          "img": "/assets1/lattafa fakhar black.webp"
+        }
+      ]
     },
-    description: "A crisp, aromatic unisex Eau de Parfum opening with fresh apple and bergamot over warm tonka bean and amberwood.",
-    scentStory: "Bold, modern, and versatile for day or evening wear.",
-    aromaProfile: "Aromatic, Fresh, Woody",
-    frequentlyBoughtTogether: [],
+    "description": "A crisp, aromatic unisex Eau de Parfum opening with fresh apple and bergamot over warm tonka bean and amberwood.",
+    "scentStory": "Bold, modern, and versatile for day or evening wear.",
+    "aromaProfile": "Aromatic, Fresh, Woody",
+    "frequentlyBoughtTogether": []
   },
   "lattafa-badee-al-oud": {
-    id: 323,
-    slug: "lattafa-badee-al-oud",
-    title: "Lattafa Bade’e Al Oud",
-    price: "Rs 7,670",
-    priceNum: 7670,
-    brand: "Lattafa",
-    gender: "Unisex",
-    barcode: "UNI-LBA-323",
-    size: "100ML / 3.4 FL.OZ",
-    inStock: true,
-    viewingCount: 21,
-    image: "/assets1/lattafa bade e al oud.webp",
-    images: ["/assets1/lattafa bade e al oud.webp"],
-    notes: {
-      top: [{ name: "Saffron & Nutmeg", img: "/assets1/lattafa bade e al oud.webp" }],
-      middle: [{ name: "Agarwood (Oud) & Patchouli", img: "/assets1/lattafa bade e al oud.webp" }],
-      base: [{ name: "Musk & Woods", img: "/assets1/lattafa bade e al oud.webp" }],
+    "orderNo": 11,
+    "isBestSeller": false,
+    "id": 323,
+    "slug": "lattafa-badee-al-oud",
+    "title": "Lattafa Bade’e Al Oud",
+    "category": "UNISEX",
+    "price": "Rs 7,670",
+    "priceNum": 7670,
+    "image": "/assets1/lattafa bade e al oud.webp",
+    "hoverImage": "/assets1/lattafa bade e al oud.webp",
+    "inStock": true,
+    "sku": "UNI-LBA-323",
+    "brand": "Lattafa",
+    "gender": "Unisex",
+    "barcode": "UNI-LBA-323",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 21,
+    "images": [
+      "/assets1/lattafa bade e al oud.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Saffron & Nutmeg",
+          "img": "/assets1/lattafa bade e al oud.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Agarwood (Oud) & Patchouli",
+          "img": "/assets1/lattafa bade e al oud.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Musk & Woods",
+          "img": "/assets1/lattafa bade e al oud.webp"
+        }
+      ]
     },
-    description: "An opulent unisex Arabian fragrance blending spiced saffron and nutmeg with deep agarwood, patchouli, and musk.",
-    scentStory: "Rich, smoky, and unmistakably regal.",
-    aromaProfile: "Oud, Spicy, Woody",
-    frequentlyBoughtTogether: [],
+    "description": "An opulent unisex Arabian fragrance blending spiced saffron and nutmeg with deep agarwood, patchouli, and musk.",
+    "scentStory": "Rich, smoky, and unmistakably regal.",
+    "aromaProfile": "Oud, Spicy, Woody",
+    "frequentlyBoughtTogether": []
+  },
+  "j.-jannan-sports": {
+    "orderNo": 12,
+    "isBestSeller": false,
+    "id": 314,
+    "slug": "j.-jannan-sports",
+    "title": "J. Janan Sports",
+    "category": "MEN",
+    "price": "Rs 6,600",
+    "priceNum": 6600,
+    "image": "/assets1/j.-jannan-sports.webp",
+    "hoverImage": "/assets1/j.-jannan-sports.webp",
+    "inStock": true,
+    "sku": "MEN-JJS-314",
+    "brand": "J.",
+    "gender": "Men",
+    "barcode": "MEN-JJS-324",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 18,
+    "images": [
+      "/assets1/j.-jannan-sports.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Bergamot, Lemon & Pineapple",
+          "img": "/assets1/j.-jannan-sports.webp"
+        },
+        {
+          "name": "Pink Pepper, Blackcurrant & Marine Notes",
+          "img": "/assets1/j.-jannan-sports.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Rose, Geranium & Jasmine",
+          "img": "/assets1/j.-jannan-sports.webp"
+        },
+        {
+          "name": "Lily of the Valley",
+          "img": "/assets1/j.-jannan-sports.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Cedarwood, Patchouli & Ambergris",
+          "img": "/assets1/j.-jannan-sports.webp"
+        },
+        {
+          "name": "Tonka, Vanilla & Musk",
+          "img": "/assets1/j.-jannan-sports.webp"
+        }
+      ]
+    },
+    "description": "An energetic masculine fragrance by J. opening with crisp citrus, pineapple, and marine notes over a floral heart and a warm, woody-musky base.",
+    "scentStory": "Fresh, dynamic, and built for everyday confidence.",
+    "aromaProfile": "Citrus, Woody, Chypre, Musky",
+    "frequentlyBoughtTogether": []
+  },
+  "lattafa-teriaq-intense": {
+    "orderNo": 13,
+    "isBestSeller": false,
+    "id": 315,
+    "slug": "lattafa-teriaq-intense",
+    "title": "Lattafa Teriaq Intense",
+    "category": "UNISEX",
+    "price": "Rs 15,000",
+    "priceNum": 15000,
+    "image": "/assets1/Meraq Perfume Bottle with Soft Shadow.webp",
+    "hoverImage": "/assets1/Meraq Perfume Bottle with Soft Shadow.webp",
+    "inStock": true,
+    "sku": "UNI-LTI-315",
+    "brand": "Lattafa",
+    "gender": "Unisex",
+    "barcode": "UNI-LTI-325",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 24,
+    "images": [
+      "/assets1/Meraq Perfume Bottle with Soft Shadow.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Bergamot & Saffron",
+          "img": "/assets1/Meraq Perfume Bottle with Soft Shadow.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Plum Liquor & Cinnamon",
+          "img": "/assets1/Meraq Perfume Bottle with Soft Shadow.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Amber, Tonka Bean & Benzoin",
+          "img": "/assets1/Meraq Perfume Bottle with Soft Shadow.webp"
+        }
+      ]
+    },
+    "description": "A bold unisex Eau de Parfum by Lattafa crafted by master perfumer Quentin Bisch, blending rich saffron, spiced plum liquor, and warm cinnamon over a deep amber and tonka bean base.",
+    "scentStory": "Warm, spicy, and unapologetically bold.",
+    "aromaProfile": "Amber, Warm Spicy, Fruity, Sweet",
+    "frequentlyBoughtTogether": []
+  },
+  "j-jannan-pour-femme": {
+    "orderNo": 9,
+    "isBestSeller": true,
+    "id": 321,
+    "slug": "j-jannan-pour-femme",
+    "title": "J. Jannan Pour Femme",
+    "category": "WOMEN",
+    "price": "Rs 6,200",
+    "priceNum": 6200,
+    "image": "/assets1/j.-jannan-pour-femme.webp",
+    "hoverImage": "/assets1/j.-jannan-pour-femme.webp",
+    "inStock": true,
+    "sku": "WOM-JPF-321",
+    "brand": "J.",
+    "gender": "Women",
+    "barcode": "WOM-JPF-321",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 16,
+    "images": [
+      "/assets1/j.-jannan-pour-femme.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Bergamot",
+          "img": "/assets1/j.-jannan-pour-femme.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "Rose & Jasmine",
+          "img": "/assets1/j.-jannan-pour-femme.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Vanilla & White Musk",
+          "img": "/assets1/j.-jannan-pour-femme.webp"
+        }
+      ]
+    },
+    "description": "An elegant feminine Eau de Parfum with sparkling bergamot, delicate rose, jasmine, and creamy vanilla.",
+    "scentStory": "Soft, radiant, and effortlessly sophisticated.",
+    "aromaProfile": "Floral, Sweet, Musky",
+    "frequentlyBoughtTogether": []
+  }
+};
+
+const ALL_PRODUCTS: UnifiedProduct[] = Object.values(PRODUCT_CATALOG).sort(
+  (a, b) => a.orderNo - b.orderNo
+);
+
+export const AMD_DATA: {
+  bestSellers: UnifiedProduct[];
+  newArrivals: UnifiedProduct[];
+  vintageCarousel: UnifiedProduct[];
+  trendingTabs: {
+    men: UnifiedProduct[];
+    women: UnifiedProduct[];
+    unisex: UnifiedProduct[];
+  };
+} = {
+  bestSellers: ALL_PRODUCTS.filter((p) => p.isBestSeller).sort(
+    (a, b) => b.orderNo - a.orderNo
+  ),
+  newArrivals: [...ALL_PRODUCTS].sort((a, b) => b.orderNo - a.orderNo),
+  vintageCarousel: [],
+  trendingTabs: {
+    men: ALL_PRODUCTS.filter((p) => p.category === "MEN"),
+    women: ALL_PRODUCTS.filter((p) => p.category === "WOMEN"),
+    unisex: ALL_PRODUCTS.filter((p) => p.category === "UNISEX"),
   },
 };
 
@@ -451,28 +635,32 @@ export const FAQ_LIST: FaqItem[] = [
   {
     id: 1,
     question: "Are your perfumes authentic?",
-    answer: "Yes, every fragrance is 100% authentic and sourced directly from authorized distributors."
+    answer:
+      "Yes, every fragrance is 100% authentic and sourced directly from authorized distributors.",
   },
   {
     id: 2,
     question: "What is your shipping policy across Pakistan?",
-    answer: "We offer fast, insured Cash on Delivery (COD) nationwide across Pakistan. Standard delivery takes 2–4 working days."
+    answer:
+      "We offer fast, insured Cash on Delivery (COD) nationwide across Pakistan. Standard delivery takes 2–4 working days.",
   },
   {
     id: 3,
     question: "Can I return or exchange a fragrance if I change my mind?",
-    answer: "Due to hygiene and quality standards, we do not accept returns or exchanges based on personal scent preference after delivery. Returns are only accepted if the product arrives damaged or incorrect, provided the original seal and packaging remain intact."
+    answer:
+      "Due to hygiene and quality standards, we do not accept returns or exchanges based on personal scent preference after delivery. Returns are only accepted if the product arrives damaged or incorrect, provided the original seal and packaging remain intact.",
   },
   {
     id: 4,
     question: "How do I order a fragrance?",
-    answer: "Click 'Order on WhatsApp' on any product card or product detail page to send your order directly to our team on WhatsApp.",
-    defaultOpen: true
+    answer:
+      "Click 'Order on WhatsApp' on any product card or product detail page to send your order directly to our team on WhatsApp.",
+    defaultOpen: true,
   },
   {
     id: 5,
     question: "What if the fragrance I want is not available on the website?",
-    answer: "You can message us directly on WhatsApp to request a specific perfume, and our team will check availability or source it for you."
-  }
+    answer:
+      "You can message us directly on WhatsApp to request a specific perfume, and our team will check availability or source it for you.",
+  },
 ];
-

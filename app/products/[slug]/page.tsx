@@ -1,7 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import ProductDetailPage from "@/src/components/product/ProductDetailPage";
-import { AMD_PDP_CATALOG } from "@/src/data/catalog";
+import { PRODUCT_CATALOG } from "@/src/data/catalog";
 import { buildMetadata, SITE_URL } from "@/src/lib/seo";
 
 export async function generateMetadata({
@@ -10,7 +10,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const product = AMD_PDP_CATALOG[slug];
+  const product = PRODUCT_CATALOG[slug];
   if (!product) {
     return buildMetadata({
       title: "Product Not Found",
@@ -35,7 +35,7 @@ export default async function ProductRoute({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const product = AMD_PDP_CATALOG[slug];
+  const product = PRODUCT_CATALOG[slug];
 
   return (
     <>

@@ -12,12 +12,6 @@ const FAQSection = dynamic(() => import("@/src/components/sections/FaqSection").
 const BrandsSection = dynamic(() => import("@/src/components/sections/BrandsSection"));
 
 export default function HomePage() {
-  const sortedNewArrivals = [...AMD_DATA.newArrivals].sort((a, b) => {
-    const timeA = a.createdAt ? new Date(a.createdAt).getTime() : 0;
-    const timeB = b.createdAt ? new Date(b.createdAt).getTime() : 0;
-    return (Number.isNaN(timeB) ? 0 : timeB) - (Number.isNaN(timeA) ? 0 : timeA);
-  });
-
   return (
     <>
       {/* 1. Hero Slideshow */}
@@ -29,6 +23,7 @@ export default function HomePage() {
         gridId="bestSellersGrid"
         title="BEST SELLERS"
         products={AMD_DATA.bestSellers}
+        loadMoreText="Load More"
       />
 
       {/* 4. Featured Product Spotlight */}
@@ -42,8 +37,7 @@ export default function HomePage() {
         id="new-arrivals"
         gridId="newArrivalsGrid"
         title="NEW ARRIVALS"
-        products={sortedNewArrivals}
-        loadMoreText="Load More"
+        products={AMD_DATA.newArrivals}
       />
 
       {/* 7. Collection Banner */}
