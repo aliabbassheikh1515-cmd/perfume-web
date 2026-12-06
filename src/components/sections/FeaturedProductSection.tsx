@@ -12,7 +12,7 @@ export default function FeaturedProductSection() {
       price: product.price,
       collection: "Unisex",
       sku: "UNI-LK-313",
-      url: origin ? `${origin}/collection/Unisex/product/lattafa-khamrah` : "/collection/Unisex/product/lattafa-khamrah",
+      url: origin ,
     });
     window.open(url, "_blank", "noopener,noreferrer");
   };

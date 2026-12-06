@@ -519,7 +519,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "aromaProfile": "Amber, Warm Spicy, Fruity, Sweet",
     "frequentlyBoughtTogether": []
   },
-  "french-avenue-liquid-brfun": {
+  "french-avenue-liquid-brun": {
     "orderNo": 2,
     "isBestSeller": true,
     "id": 314,
