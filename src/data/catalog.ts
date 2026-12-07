@@ -601,7 +601,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "isBestSeller": true,
     "id": 370,
     "slug": "club-de-nuit-intense-man",
-    "title": "club-de-nuit-intense-man",
+    "title": "Club de nuit Intense Man",
     "category": "MEN",
     "price": "Rs 11,000",
     "priceNum": 11000,
