@@ -2,7 +2,7 @@ import { UnifiedProduct } from "../types";
 
 export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
   "lattafa-khamrah": {
-    "orderNo": 1,
+    "orderNo": 2,
     "isBestSeller": true,
     "id": 313,
     "slug": "lattafa-khamrah",
@@ -54,7 +54,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "slug": "afnan-supremacy-collector-edition",
     "title": "Afnan Supremacy Collector Edition",
     "category": "UNISEX",
-    "price": "Rs 13600",
+    "price": "Rs 13,600",
     "priceNum": 13600,
     "image": "/assets1/afnan-supermacy-collector-edition.webp",
     "hoverImage": "/assets1/afnan-supermacy-collector-edition.webp",
@@ -371,7 +371,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
   },
   "lattafa-badee-al-oud": {
     "orderNo": 11,
-    "isBestSeller": false,
+    "isBestSeller": true,
     "id": 323,
     "slug": "lattafa-badee-al-oud",
     "title": "Lattafa Bade’e Al Oud",
@@ -417,7 +417,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
   },
   "j.-jannan-sports": {
     "orderNo": 12,
-    "isBestSeller": false,
+    "isBestSeller": true,
     "id": 314,
     "slug": "j.-jannan-sports",
     "title": "J. Janan Sports",
@@ -475,7 +475,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
   },
   "lattafa-teriaq-intense": {
     "orderNo": 13,
-    "isBestSeller": false,
+    "isBestSeller": true,
     "id": 315,
     "slug": "lattafa-teriaq-intense",
     "title": "Lattafa Teriaq Intense",
@@ -520,7 +520,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "frequentlyBoughtTogether": []
   },
   "french-avenue-liquid-brun": {
-    "orderNo": 2,
+    "orderNo": 1,
     "isBestSeller": true,
     "id": 314,
     "slug": "french-avenue-liquid-brun",
@@ -552,7 +552,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
   },
   "j-jannan-pour-femme": {
     "orderNo": 9,
-    "isBestSeller": true,
+    "isBestSeller": false,
     "id": 321,
     "slug": "j-jannan-pour-femme",
     "title": "J. Jannan Pour Femme",
@@ -598,7 +598,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
   },
   "club-de-nuit-intense-man": {
     "orderNo": 14,
-    "isBestSeller": true,
+    "isBestSeller": false,
     "id": 370,
     "slug": "club-de-nuit-intense-man",
     "title": "Club de nuit Intense Man",
@@ -658,9 +658,9 @@ export const AMD_DATA: {
     unisex: UnifiedProduct[];
   };
 } = {
-  bestSellers: ALL_PRODUCTS.filter((p) => p.isBestSeller).sort(
-    (a, b) => b.orderNo - a.orderNo
-  ),
+  bestSellers: Object.values(PRODUCT_CATALOG)
+    .filter((product) => product.isBestSeller === true)
+    .sort((a, b) => a.orderNo - b.orderNo),
   newArrivals: [...ALL_PRODUCTS].sort((a, b) => b.orderNo - a.orderNo),
   vintageCarousel: [],
   trendingTabs: {
