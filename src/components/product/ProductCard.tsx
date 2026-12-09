@@ -91,13 +91,14 @@ export default function ProductCard({ product }: ProductCardProps) {
               <Link href={productHref}>{product.title}</Link>
             </h3>
             <div className="t4s-product-price">{product.price}</div>
-            <button
+            {/* <button
               type="button"
               onClick={handleWhatsAppOrder}
-              className="mt-2.5 w-full py-2 px-3 bg-[#241E1A] text-[#F7F3EC] text-[11px] uppercase tracking-[0.12em] font-medium hover:bg-[#3B0A16] transition-colors cursor-pointer"
+              style={{ backgroundColor: "#4A001F", color: "#F7F3EC" }}
+              className="mt-2.5 w-full py-2 px-3 text-[11px] uppercase tracking-[0.12em] font-medium hover:opacity-90 transition-opacity cursor-pointer"
             >
               Order on WhatsApp
-            </button>
+            </button> */}
           </div>
         </div>
       </div>
