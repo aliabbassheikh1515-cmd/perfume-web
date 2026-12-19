@@ -641,7 +641,52 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "scentStory": "Soft, isticated.",
     "aromaProfile": "Fl, Musky",
     "frequentlyBoughtTogether": []
-  }
+  },
+  "j-jannan-Platinum": {
+    "orderNo": 19,
+    "isBestSeller": false,
+    "id": 374,
+    "slug": "j-jannan-Platinum",
+    "title": "j.jannan Platinum",
+    "category": "MEN",
+    "price": "Rs 6,500",
+    "priceNum": 6500,
+    "image": "/assets1/Janan Platinum Chrome Perfume Bottle.webp ",
+    "hoverImage": "/assets1/Janan Platinum Chrome Perfume Bottle.webp",
+    "inStock": true,
+    "sku": "CK-321",
+    "brand": "j.",
+    "gender": "Men",
+    "barcode": "CK-321",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 18,
+    "images": [
+      "/assets1/Janan Platinum Chrome Perfume Bottle.webp"
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Berot",
+          "img": "/assets1/Janan Platinum Chrome Perfume Bottle.webp"
+        }
+      ],
+      "middle": [
+        {
+          "name": "citrus ",
+          "img": "/assets1/Janan Platinum Chrome Perfume Bottle.webp"
+        }
+      ],
+      "base": [
+        {
+          "name": "Van Musk",
+          "img": "/assets1/Janan Platinum Chrome Perfume Bottle.webp"
+        }
+      ]
+    },
+    "description": "J. Jannan Platinum is a sophisticated and captivating fragrance that embodies elegance, confidence, and timeless masculinity. Its refined scent profile creates a perfect balance of freshness, warmth, and sensual depth, leaving a memorable impression wherever you go. Perfect for the modern gentleman who appreciates luxury and distinction.",
+    "scentStory": "Elegant, captivating, and effortlessly luxurious",
+    "aromaProfile": "Fresh, Woody, Warm, Aromatic.",
+    "frequentlyBoughtTogether":[]}
 };
 
 const ALL_PRODUCTS: UnifiedProduct[] = Object.values(PRODUCT_CATALOG).sort(
