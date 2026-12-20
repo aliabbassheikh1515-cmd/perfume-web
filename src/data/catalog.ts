@@ -651,7 +651,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "category": "MEN",
     "price": "Rs 6,500",
     "priceNum": 6500,
-    "image": "/assets1/Janan Platinum Chrome Perfume Bottle.webp ",
+    "image": "/assets1/Janan Platinum Chrome Perfume Bottle.webp",
     "hoverImage": "/assets1/Janan Platinum Chrome Perfume Bottle.webp",
     "inStock": true,
     "sku": "CK-321",
