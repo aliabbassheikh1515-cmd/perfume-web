@@ -697,7 +697,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "category": "UNISEX",
     "price": "Rs 5,000",
     "priceNum": 5000,
-    "image": "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp:",
+    "image": "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp",
     "hoverImage": "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp",
     "inStock": true,
     "sku": "STI-LGI-375",
