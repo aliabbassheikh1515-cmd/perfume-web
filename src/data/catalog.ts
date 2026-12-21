@@ -687,7 +687,54 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "scentStory": "Elegant, captivating, and effortlessly luxurious",
     "aromaProfile": "Fresh, Woody, Warm, Aromatic.",
     "frequentlyBoughtTogether":[]}
+
+, "Thomas-Kosmala-no-4-impression-after-love-By-fregrence-delux": {
+    "orderNo": 20,
+    "isBestSeller": true,
+    "id": 375,
+    "slug": "Thomas-Kosmala-no-4-impression-after-love-By-fregrence-delux",
+    "title": "Thomas kosmala no 4 impression after love by Fregrence Delux",
+    "category": "UNISEX",
+    "price": "Rs 5,000",
+    "priceNum": 5000,
+    "image": "/assets1/:Fragrance Deluxe No.4 Perfume Bottle.webp:",
+    "hoverImage": "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp",
+    "inStock": true,
+    "sku": "STI-LGI-375",
+    "brand": "Fregrance Delux impression of Thomas Kosmala",
+    "gender": "Unisex",
+    "barcode": "STI-LGI-375",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 21,
+    "images": [
+      "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp",
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Lemon Zest, Bitter Orange, Citrusy Accords",
+          "img": "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp",
+        }
+      ],
+      "middle": [
+        {
+          "name": "Aromatic Musk, Orange Blossom, Fresh Floral Accords",
+          "img": "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp",
+        }
+      ],
+      "base": [
+        {
+          "name": "Amber, White Musk, Woody Notes, Sensual Musk",
+          "img": "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp",
+        }
+      ]
+    },
+    "description": " Thomas Kosmala no 4 After Love by Fregrence Delux. Made in UAE. Lasting 10 Hours.",
+    "scentStory": " Fresh, Musky, Amber, Woody, Citrus",
+    "aromaProfile": " Elegant, sensual, warm, and captivating.",
+    "frequentlyBoughtTogether": [] },
 };
+
 
 const ALL_PRODUCTS: UnifiedProduct[] = Object.values(PRODUCT_CATALOG).sort(
   (a, b) => a.orderNo - b.orderNo
