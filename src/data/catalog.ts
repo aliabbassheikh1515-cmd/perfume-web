@@ -686,9 +686,9 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "description": "J. Jannan Platinum is a sophisticated and captivating fragrance that embodies elegance, confidence, and timeless masculinity. Its refined scent profile creates a perfect balance of freshness, warmth, and sensual depth, leaving a memorable impression wherever you go. Perfect for the modern gentleman who appreciates luxury and distinction.",
     "scentStory": "Elegant, captivating, and effortlessly luxurious",
     "aromaProfile": "Fresh, Woody, Warm, Aromatic.",
-    "frequentlyBoughtTogether":[]}
-
-, "Thomas-Kosmala-no-4-impression-after-love-By-fregrence-delux": {
+    "frequentlyBoughtTogether":[]
+  },
+ "Thomas-Kosmala-no-4-impression-after-love-By-fregrence-delux": {
     "orderNo": 20,
     "isBestSeller": true,
     "id": 375,
@@ -697,7 +697,7 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "category": "UNISEX",
     "price": "Rs 5,000",
     "priceNum": 5000,
-    "image": "/assets1/:Fragrance Deluxe No.4 Perfume Bottle.webp:",
+    "image": "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp:",
     "hoverImage": "/assets1/Fragrance Deluxe No.4 Perfume Bottle.webp",
     "inStock": true,
     "sku": "STI-LGI-375",
