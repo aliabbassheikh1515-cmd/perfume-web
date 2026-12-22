@@ -778,6 +778,52 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "description": " **Oud & Roses** is a luxurious blend of elegant roses and rich oud, creating a beautiful balance of floral freshness and deep woody warmth. Its captivating aroma adds sophistication, charm, and a touch of royalty, making it perfect for those who love timeless and elegant fragrances.",
     "scentStory": " A luxurious dance of velvety roses and rich oud, elegant, warm, and timeless.",
     "aromaProfile": " Rose, Oud, Floral, Woody, Musky.",
+    "frequentlyBoughtTogether": []
+  },
+     "Lattafa-Opulent-Dubai": {
+    "orderNo": 22,
+    "isBestSeller": true,
+    "id": 377,
+    "slug": "Lattafa-Opulent-Dubai",
+    "title": "Lattafa Opulent Dubai",
+    "category": "UNISEX",
+    "price": "Rs 4,880",
+    "priceNum": 4880,
+    "image": "/assets1/Opulent Dubai Aqua Gold Perfume Bottle.webp",
+    "hoverImage": "/assets1/Opulent Dubai Aqua Gold Perfume Bottle.webp",
+    "inStock": true,
+    "sku": "SOI-LMI-377",
+    "brand": "Lattafa",
+    "gender": "Unisex",
+    "barcode": "SOI-LMI-377",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 23,
+    "images": [
+      "/assets1/Opulent Dubai Aqua Gold Perfume Bottle.webp",
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Mango, Grapefruit, Lemon, Ginger",
+          "img": "/assets1/Opulent Dubai Aqua Gold Perfume Bottle.webp",
+        }
+      ],
+      "middle": [
+        {
+          "name": "Jasmine, Violet, Cedarwood",
+          "img": "/assets1/Opulent Dubai Aqua Gold Perfume Bottle.webp",
+        }
+      ],
+      "base": [
+        {
+          "name": "Ambergris, Woody Notes, Oakmoss, Benzoin",
+          "img": "/assets1/Opulent Dubai Aqua Gold Perfume Bottlee.webp",
+        }
+      ]
+    },
+    "description": " **Lattafa Opulent Dubai** is a luxurious and captivating fragrance that blends juicy fruity freshness with elegant floral accords and rich woody warmth. Its sophisticated aroma creates a bold yet smooth impression, leaving a memorable and long-lasting trail. Perfect for those who love premium, modern, and distinctive fragrances.",
+    "scentStory": " A vibrant blend of juicy fruits, elegant florals, and warm woods, creating a luxurious and unforgettable scent",
+    "aromaProfile": " Fruity, Floral, Woody, Amber, Fresh.",
     "frequentlyBoughtTogether": []},
   }
 
