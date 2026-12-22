@@ -732,8 +732,54 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "description": " Thomas Kosmala no 4 After Love by Fregrence Delux. Made in UAE. Lasting 10 Hours.",
     "scentStory": " Fresh, Musky, Amber, Woody, Citrus",
     "aromaProfile": " Elegant, sensual, warm, and captivating.",
-    "frequentlyBoughtTogether": [] },
-};
+    "frequentlyBoughtTogether": [] 
+  },
+    "Oud-And-Roses-By-Ahmed-al-Maghribi": {
+    "orderNo": 21,
+    "isBestSeller": true,
+    "id": 376,
+    "slug": "Oud-And-Roses-By-Ahmed-al-Maghribi",
+    "title": "Oud and Roses By Ahmed Al Maghribi",
+    "category": "UNISEX",
+    "price": "Rs 10,000",
+    "priceNum": 10000,
+    "image": "/assets1/Oud & Roses Purple Perfume Bottle.webp",
+    "hoverImage": "/assets1/Oud & Roses Purple Perfume Bottle.webp",
+    "inStock": true,
+    "sku": "SNI-LLI-376",
+    "brand": "Ahmed Al Maghribi",
+    "gender": "Unisex",
+    "barcode": "SNI-LLI-376",
+    "size": "60ML / 3.4 FL.OZ",
+    "viewingCount": 22,
+    "images": [
+      "/assets1/Oud & Roses Purple Perfume Bottle.webp",
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Fresh Rose, Saffron",
+          "img": "/assets1/Oud & Roses Purple Perfume Bottle.webp",
+        }
+      ],
+      "middle": [
+        {
+          "name": "Bulgarian Rose, Floral Notes",
+          "img": "/assets1/Oud & Roses Purple Perfume Bottle.webp",
+        }
+      ],
+      "base": [
+        {
+          "name": "Oud, Amber, Musk",
+          "img": "/assets1/Oud & Roses Purple Perfume Bottle.webp",
+        }
+      ]
+    },
+    "description": " **Oud & Roses** is a luxurious blend of elegant roses and rich oud, creating a beautiful balance of floral freshness and deep woody warmth. Its captivating aroma adds sophistication, charm, and a touch of royalty, making it perfect for those who love timeless and elegant fragrances.",
+    "scentStory": " A luxurious dance of velvety roses and rich oud, elegant, warm, and timeless.",
+    "aromaProfile": " Rose, Oud, Floral, Woody, Musky.",
+    "frequentlyBoughtTogether": []},
+  }
 
 
 const ALL_PRODUCTS: UnifiedProduct[] = Object.values(PRODUCT_CATALOG).sort(
