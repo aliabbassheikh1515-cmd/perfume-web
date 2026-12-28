@@ -824,6 +824,52 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "description": " **Lattafa Opulent Dubai** is a luxurious and captivating fragrance that blends juicy fruity freshness with elegant floral accords and rich woody warmth. Its sophisticated aroma creates a bold yet smooth impression, leaving a memorable and long-lasting trail. Perfect for those who love premium, modern, and distinctive fragrances.",
     "scentStory": " A vibrant blend of juicy fruits, elegant florals, and warm woods, creating a luxurious and unforgettable scent",
     "aromaProfile": " Fruity, Floral, Woody, Amber, Fresh.",
+    "frequentlyBoughtTogether": []
+   },
+     "Lattafa-Asad-Bourbon": {
+    "orderNo": 23,
+    "isBestSeller": true,
+    "id": 378,
+    "slug": "Lattafa-Asad-Bourbon",
+    "title": "Lattafa asad Bourbon",
+    "category": "UNISEX",
+    "price": "Rs 7,800",
+    "priceNum": 7800,
+    "image": "/assets1/lattafa-asad-burbon.webp",
+    "hoverImage": "/assets1/lattafa-asad-burbon.webp",
+    "inStock": true,
+    "sku": "SWI-LNI-378",
+    "brand": "Lattafa",
+    "gender": "Unisex",
+    "barcode": "SWI-LNI-378",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 24,
+    "images": [
+      "/assets1/lattafa-asad-burbon.webp",
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Pink Pepper, Lavender, Mirabelle Plum",
+          "img": "/assets1/lattafa-asad-burbon.webp",
+        }
+      ],
+      "middle": [
+        {
+          "name": "Cacao, Davana, Nutmeg",
+          "img": "/assets1/lattafa-asad-burbon.webp",
+        }
+      ],
+      "base": [
+        {
+          "name": "Vetiver, Bourbon Vanilla, Amber",
+          "img": "/assets1/lattafa-asad-burbon.webp",
+        }
+      ]
+    },
+    "description": " Lattafa Asad Bourbon is a captivating fragrance that blends fruity freshness with warm spices and rich sweetness. It opens with juicy Mirabelle Plum, aromatic Lavender, and spicy Pink Pepper. The heart reveals an irresistible combination of rich Cacao, Davana, and Nutmeg, creating a warm and sophisticated character. Finally, Bourbon Vanilla, Amber, and Vetiver deliver a smooth, creamy, and long-lasting finish. A perfect fragrance for those who appreciate elegance, confidence, and irresistible warmth.",
+    "scentStory": " A bold blend of fruity sweetness, warm spices, and creamy bourbon vanilla that leaves a sophisticated and unforgettable impression.",
+    "aromaProfile": " Sweet, Spicy, Warm, Vanilla, Amber.",
     "frequentlyBoughtTogether": []},
   }
 
