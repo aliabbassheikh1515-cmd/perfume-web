@@ -870,6 +870,52 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "description": " Lattafa Asad Bourbon is a captivating fragrance that blends fruity freshness with warm spices and rich sweetness. It opens with juicy Mirabelle Plum, aromatic Lavender, and spicy Pink Pepper. The heart reveals an irresistible combination of rich Cacao, Davana, and Nutmeg, creating a warm and sophisticated character. Finally, Bourbon Vanilla, Amber, and Vetiver deliver a smooth, creamy, and long-lasting finish. A perfect fragrance for those who appreciate elegance, confidence, and irresistible warmth.",
     "scentStory": " A bold blend of fruity sweetness, warm spices, and creamy bourbon vanilla that leaves a sophisticated and unforgettable impression.",
     "aromaProfile": " Sweet, Spicy, Warm, Vanilla, Amber.",
+    "frequentlyBoughtTogether": []
+  },
+  "Stronger-Than-You-Intensely": {
+    "orderNo": 24,
+    "isBestSeller": true,
+    "id": 379,
+    "slug": "Stronger-Than-You-Intensely",
+    "title": "Stronger Than You Intensely",
+    "category": "UNISEX",
+    "price": "Rs 10,200",
+    "priceNum": 10200,
+    "image": "/assets1/Stronger Than You Perfume Bottle.webp",
+    "hoverImage": "/assets1/Stronger Than You Perfume Bottle.webp",
+    "inStock": true,
+    "sku": "SEI-LEI-379",
+    "brand": "Fregrance Delux",
+    "gender": "Unisex",
+    "barcode": "SEI-LEI-379",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 25,
+    "images": [
+      "/assets1/Stronger Than You Perfume Bottle.webp",
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Cardamom, Pink Pepper, Violet Leaves",
+          "img": "/assets1/Stronger Than You Perfume Bottle.webp",
+        }
+      ],
+      "middle": [
+        {
+          "name": "Lavender, Sage",
+          "img": "/assets1/Stronger Than You Perfume Bottle.webp",
+        }
+      ],
+      "base": [
+        {
+          "name": "Vanilla, Chestnut, Smoky Woods",
+          "img": "/assets1/Stronger Than You Perfume Bottle.webp",
+        }
+      ]
+    },
+    "description": " Stronger Than You . Imperssion Of Stronger With You By Fregrance Delux. Made in UAE. Its Not a Copy . Its Impression.",
+    "scentStory": " A warm and addictive blend of spicy freshness, aromatic herbs, and creamy vanilla that creates a confident and unforgettable impression.",
+    "aromaProfile": " Sweet, Spicy, Warm, Woody, Vanilla.",
     "frequentlyBoughtTogether": []},
   }
 
