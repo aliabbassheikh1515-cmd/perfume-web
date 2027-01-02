@@ -916,9 +916,54 @@ export const PRODUCT_CATALOG: Record<string, UnifiedProduct> = {
     "description": " Stronger Than You . Imperssion Of Stronger With You By Fregrance Delux. Made in UAE. Its Not a Copy . Its Impression.",
     "scentStory": " A warm and addictive blend of spicy freshness, aromatic herbs, and creamy vanilla that creates a confident and unforgettable impression.",
     "aromaProfile": " Sweet, Spicy, Warm, Woody, Vanilla.",
+    "frequentlyBoughtTogether": []
+  },
+    "Lattafa-Angham": {
+    "orderNo": 25,
+    "isBestSeller": true,
+    "id": 380,
+    "slug": "Lattafa-Angham",
+    "title": "Lattafa Angham",
+    "category": "UNISEX",
+    "price": "Rs 6,900",
+    "priceNum": 6900,
+    "image": "/assets1/Luxury Gold-Embossed Perfume Bottle.webp",
+    "hoverImage": "/assets1/Luxury Gold-Embossed Perfume Bottle.webp",
+    "inStock": true,
+    "sku": "SPI-SEI-380",
+    "brand": "Lattafa",
+    "gender": "Unisex",
+    "barcode": "SPI-SEI-380",
+    "size": "100ML / 3.4 FL.OZ",
+    "viewingCount": 26,
+    "images": [
+      "/assets1/Luxury Gold-Embossed Perfume Bottle.webp",
+    ],
+    "notes": {
+      "top": [
+        {
+          "name": "Mandarin, Ginger, Pink Pepper",
+          "img": "/assets1/Luxury Gold-Embossed Perfume Bottle.webp",
+        }
+      ],
+      "middle": [
+        {
+          "name": "Lavender, Praline, Cacao, Jasmine",
+          "img": "/assets1/Luxury Gold-Embossed Perfume Bottle.webp",
+        }
+      ],
+      "base": [
+        {
+          "name": "Vanilla, Amber, Musk",
+          "img": "/assets1/Luxury Gold-Embossed Perfume Bottle.webp",
+        }
+      ]
+    },
+    "description": "Lattafa Angham is an elegant and captivating fragrance that blends fresh mandarin and spicy ginger with the smooth sweetness of praline and cacao. A beautiful heart of lavender and jasmine adds a soft floral touch, while warm vanilla, amber, and musk create a creamy, sensual, and long-lasting finish. Perfect for those who love sweet, warm, and sophisticated fragrances. ",
+    "scentStory": " A beautiful melody of sweet vanilla, soft florals, and warm spices, creating an elegant and irresistible fragrance.",
+    "aromaProfile": " Sweet, Creamy, Vanilla, Floral, Warm, Musky",
     "frequentlyBoughtTogether": []},
   }
-
 
 const ALL_PRODUCTS: UnifiedProduct[] = Object.values(PRODUCT_CATALOG).sort(
   (a, b) => a.orderNo - b.orderNo
